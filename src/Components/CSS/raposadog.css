@@ -1,5 +1,5 @@
 .raposa-container {
-  width: 420px;
+  width: 700px;
   margin: 60px auto;
   padding: 30px;
   border-radius: 18px;
@@ -56,5 +56,18 @@
   margin-top: 20px;
   border-radius: 16px;
   box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+  display: none;
+}
+
+.imagens-lado-a-lado {
+  display: flex;
+  gap: 30px;
+  margin-top: 20px;
+  justify-content: center;
+}
+
+.imagem-raposa {
+  width: 250px;
+  border-radius: 10px;
   display: none;
 }

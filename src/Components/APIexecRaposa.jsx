@@ -1,4 +1,3 @@
-
 import "/src/Components/CSS/raposadog.css";
 
 function APIexecRaposa() {
@@ -23,8 +22,8 @@ function APIexecRaposa() {
   }
 
   function buscarCachorro() {
-    let status = document.getElementById("status-raposa");
-    let imagem = document.getElementById("foto-raposa");
+    let status = document.getElementById("status-cachorro");
+    let imagem = document.getElementById("foto-cachorro");
 
     status.innerText = "Buscando Cachorrinho...";
     imagem.style.display = "none";
@@ -55,15 +54,29 @@ function APIexecRaposa() {
         </button>
       </div>
 
-      <p id="status-raposa" className="status-raposa">
-        Aguardando comando...
-      </p>
+      <div className="imagens-lado-a-lado">
+        <div>
+          <p id="status-raposa" className="status-raposa">
+            Aguardando raposa...
+          </p>
+          <img
+            id="foto-raposa"
+            alt="Raposa"
+            className="imagem-raposa"
+          />
+        </div>
 
-      <img
-        id="foto-raposa"
-        alt="Animal"
-        className="imagem-raposa"
-      />
+        <div>
+          <p id="status-cachorro" className="status-raposa">
+            Aguardando cachorro...
+          </p>
+          <img
+            id="foto-cachorro"
+            alt="Cachorro"
+            className="imagem-raposa"
+          />
+        </div>
+      </div>
     </div>
   );
 }
